@@ -261,13 +261,15 @@
   .feature p{color:var(--muted);font-size:.98rem}
   .feature .nums{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
   .feature .nums span{background:rgba(57,255,20,.12);border:1px solid rgba(57,255,20,.3);color:var(--lime-soft);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px}
-  .gets{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 10px}
-  @media(min-width:820px){.gets{grid-template-columns:repeat(4,1fr)}}
-  .get{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  .get img{width:100%;height:140px;object-fit:cover}
-  .get .t{padding:10px 12px 12px}
-  .get b{display:block;font-size:.98rem;line-height:1.25;color:#fff}
-  .get span{display:block;color:var(--muted);font-size:.85rem;line-height:1.4;margin-top:4px}
+  .gets{display:grid;grid-template-columns:1fr;gap:16px;margin:22px 0 10px}
+  @media(min-width:640px){.gets{grid-template-columns:1fr 1fr;gap:20px}}
+  .get{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .get .m{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#000}
+  .get .m.tall{aspect-ratio:540/608}
+  .get .m.wide{aspect-ratio:3/2;object-fit:contain;background:#0b0b10}
+  .get .t{padding:14px 16px 16px}
+  .get b{display:block;font-size:1.12rem;line-height:1.25;color:#fff}
+  .get span{display:block;color:var(--muted);font-size:.95rem;line-height:1.45;margin-top:5px}
   .steps{list-style:none;counter-reset:st;display:grid;gap:12px;margin:26px 0 44px}
   @media(min-width:820px){.steps{grid-template-columns:1fr 1fr}}
   .steps li{counter-increment:st;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 62px}
@@ -503,15 +505,15 @@
         <div class="ph"><img src="assets/client-carlos-ba.jpg" alt="Carlos, side view, 135 lbs before and 195 lbs after" loading="lazy" /></div>
         <div class="body">
           <div class="quote">Carlos went from 135 lbs to 195 lbs.</div>
-          <div class="sub">His deadlift went from 165 lbs in week 1 to 300 lbs. &quot;Finally deadlifted 300 pounds today.&quot;</div>
-          <span class="metric">+60 lbs, deadlift 165 to 300</span>
+          <div class="sub">He put 4 inches on his arms in 9 months, and his deadlift went from 165 lbs to 300. &quot;Finally deadlifted 300 pounds today.&quot;</div>
+          <span class="metric">+60 lbs, +4&quot; arms</span>
         </div>
       </div>
       <div class="card">
         <div class="ph"><img src="assets/client-mido-ba.jpg" alt="Mido, front view, week 1 and week 24, face covered" loading="lazy" /></div>
         <div class="body">
           <div class="quote">Mido: 7 years in the gym, still skinny fat.</div>
-          <div class="sub">6 months with me. The first abs of his life, and his bench went from 1 plate (60 kg) to 100+ kg.</div>
+          <div class="sub">The first abs of his life. He put 2.5 inches on his arms in under 6 months, and his bench went from 1 plate (60 kg) to 100+ kg.</div>
           <span class="metric">Bench 60 to 100+ kg, arms +2.5&quot;</span>
         </div>
       </div>
@@ -526,15 +528,33 @@
       <div class="card">
         <div class="ph"><img src="assets/client-alex-ba.jpg" alt="Alex before and after mirror photos" loading="lazy" /></div>
         <div class="body">
-          <div class="quote">Alex, benching 170 for 5 sets of 5.</div>
+          <div class="quote">Alex put on 12 pounds and kept his abs.</div>
           <div class="sub">&quot;About to finish 170 5x5 bench.&quot; His best single set of 5 before that was 175.</div>
-          <span class="metric">170 lb bench, 5x5</span>
+          <span class="metric">+12 lbs, abs kept</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="assets/client-doctor-ba.jpg" alt="A doctor client before and after, side view then flexing" loading="lazy" /></div>
+        <div class="body">
+          <div class="quote">A doctor: down 26 lbs, up 7 lbs of muscle.</div>
+          <div class="sub">He lost 26 lbs and put on 7 lbs of muscle in 6 months.</div>
+          <span class="metric">-26 lbs, +7 lbs muscle</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ph"><img src="assets/client-25yo-ba.jpg" alt="A 25 year old client before and after 12 weeks, front view" loading="lazy" /></div>
+        <div class="body">
+          <div class="quote">25 years old: down 10 lbs, up 6 lbs of lean mass.</div>
+          <div class="sub">12 weeks on the program. Leaner and bigger at the same time.</div>
+          <span class="metric">-10 lbs, +6 lbs lean, 12 weeks</span>
         </div>
       </div>
     </div>
 
     <p class="muted" style="text-align:center;margin-top:34px;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:.85rem">Real screenshots from real check-ins</p>
     <div class="dm-grid">
+      <div class="dm"><img src="assets/wa-sherwyn-worth.jpg" alt="Sherwyn&#x27;s text about the call: each pointer you could say was worth $100" loading="lazy" /></div>
+      <div class="dm"><img src="assets/wa-regret.jpg" alt="Mido: Thanks coach not regretting working with you for one bit. Made the right choice" loading="lazy" /></div>
       <div class="dm"><img src="assets/wa-carlos-deadlift-300.jpg" alt="Client message: Finally deadlifted 300 pounds today" loading="lazy" /></div>
       <div class="dm"><img src="assets/67bcb77e09833_Screenshot_20220810-000835_WhatsApp.jpg" alt="Client check-in: benching 130 for 5x5" loading="lazy" /></div>
       <div class="dm"><img src="assets/67bcb654d943f_Screenshot_20220720-160220_WhatsApp.jpg" alt="Client check-in: squat, bench, overhead press and deadlift numbers climbing" loading="lazy" /></div>
@@ -568,14 +588,14 @@
     <ol class="steps">
       <li><b>The Get Unstuck call (90 minutes, on video).</b><span>We go through your training, your diet and your history, and find the exact reason you're stuck.</span></li>
       <li><b>Your plan, built around you.</b><span>Your training program and your diet, made for your body, your gym and your schedule.</span></li>
-      <li><b>Weekly 1-on-1 video check-ins.</b><span>I review your training, your diet and your photos every week, on camera.</span></li>
+      <li><b>1-on-1 video check-ins.</b><span>I review your training, your diet and your photos, on camera.</span></li>
       <li><b>Me on WhatsApp, 24/7.</b><span>Send me a set, a meal or a question any time. You get my answer, not an assistant's.</span></li>
     </ol>
     <div class="gets">
-      <div class="get"><img src="assets/feat-video-call.jpg" alt="Live 1-on-1 video call reviewing a client's deadlift" style="object-position:right center" loading="lazy" /><div class="t"><b>1-on-1 video calls</b><span>Live with me, going through your lifts rep by rep.</span></div></div>
-      <div class="get"><img src="assets/feat-recorded-breakdown.jpg" alt="Recorded video breakdown of a client's squat with Ketan's voice-over" style="object-position:center 20%" loading="lazy" /><div class="t"><b>Recorded breakdowns</b><span>Send me a set. I record what to fix.</span></div></div>
-      <div class="get"><img src="assets/feat-whatsapp.jpg" alt="WhatsApp chat: the barefoot squat tip was honestly legendary" style="object-position:center 78%" loading="lazy" /><div class="t"><b>WhatsApp access, 24/7</b><span>Message me any time. Me, not an assistant.</span></div></div>
-      <div class="get"><img src="assets/feat-diet.jpg" alt="A real day of a client's food log: 1,786 calories, 146.7 g protein" style="object-position:left top" loading="lazy" /><div class="t"><b>A diet you can hold</b><span>Real food, your numbers, tracked every day.</span></div></div>
+      <div class="get"><video class="m tall" src="assets/tile-video-call.mp4" poster="assets/tile-video-call.jpg" autoplay muted loop playsinline preload="metadata" style="object-position:center" aria-label="Live 1-on-1 Zoom call between Ketan and Sherwyn"></video><div class="t"><b>1-on-1 video calls</b><span>Live with me, going through your lifts rep by rep.</span></div></div>
+      <div class="get"><video class="m" src="assets/tile-breakdown.mp4" poster="assets/tile-breakdown.jpg" autoplay muted loop playsinline preload="metadata" style="object-position:center 30%" aria-label="Recorded breakdown of a client's squat with Ketan's face on screen"></video><div class="t"><b>Recorded breakdowns</b><span>Send me a set. I record what to fix.</span></div></div>
+      <div class="get"><img class="m" src="assets/feat-whatsapp.jpg" alt="WhatsApp chat: the barefoot squat tip was honestly legendary" style="object-position:center 78%" loading="lazy" /><div class="t"><b>WhatsApp access, 24/7</b><span>Message me any time. Me, not an assistant.</span></div></div>
+      <div class="get"><img class="m wide" src="assets/tile-sherwyn-ba.jpg" alt="Sherwyn on Jul 24, soft midsection, and on Dec 9, lean with visible abs" loading="lazy" /><div class="t"><b>The simplest program that gets results like this</b><span>Simple training, simple diet. In one stretch Sherwyn only made it to the gym 4 times in 3 weeks, and still hit 13% body fat.</span></div></div>
     </div>
 
     <span class="kicker">What you actually get</span>
@@ -623,8 +643,6 @@
     <div class="foryou">
       <div class="fy"><b>You value your time, especially your youth</b><span>You'd rather buy the flight than spend years building the plane yourself.</span></div>
       <div class="fy"><b>You're frustrated by repeated attempts</b><span>Sick of making the same mistakes and losing motivation. You just want to execute and know it works.</span></div>
-      <div class="fy"><b>You feel like an NPC in your own life</b><span>Watching everyone else make progress while you stay stuck. You're done with that.</span></div>
-      <div class="fy"><b>You're done with cheap dopamine</b><span>Weed, video games, endless scrolling. You want the real kind that comes from actually building something.</span></div>
       <div class="fy"><b>You want the powerful version of you back</b><span>Maybe you had it once. This is about becoming that guy again, for good.</span></div>
     </div>
   </div>
@@ -669,20 +687,6 @@
 </section>
 
 <!-- CLIENT REEL (bottom) -->
-<section class="reel-band">
-  <div class="wrap" style="text-align:center">
-    <span class="eyebrow">Before you decide</span>
-    <h2 class="display">Hear it from them, not me.</h2>
-    <p class="lead" style="margin:0 auto">Sixty seconds of guys who took the same step you're about to.</p>
-    <div class="reel-wrap">
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/KfyodhZmfnE?rel=0&amp;modestbranding=1&amp;playsinline=1"
-                title="60 seconds of real clients" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FINAL CTA / GET UNSTUCK OFFER -->
 <section class="final" id="book">
   <div class="wrap">
@@ -720,7 +724,7 @@
 
 <section class="closer">
   <div class="wrap">
-    <div class="collage"><img src="assets/closer-grid.jpg" alt="Before and after photos of Carlos, Mido, Artur, Alex, Ketan and Sherwyn" loading="lazy" /></div>
+    <div class="collage"><img src="assets/closer-grid-v2.jpg" alt="Before and after photos of 6 more clients" loading="lazy" /></div>
     <h2 class="display" style="margin-top:26px">Your turn.</h2>
     <a href="https://buy.stripe.com/7sY4gz5ZM4NO1Dn8jpfAc0k" class="cta big block" data-cta="closer" style="margin-top:18px">Get Unstuck</a>
     <div class="scar">$299. 90 minutes, 1-on-1 with me. Join my coaching after and it comes off the price.</div>
